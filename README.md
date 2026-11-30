@@ -20,13 +20,13 @@ Then visit http://localhost:8000.
 - `styles.css`: base layout and responsive styles.
 - `refinements.css`: luxury visual styling, transitions and scroll animations.
 - `app.js`: illustrative catalogue, search, saved styles, wholesale enquiry list, message preparation and scroll effects.
-- `assets/`: all four campaign and product images.
+- `assets/`: campaign image and 19 numbered product images (`1.jpeg`–`19.jpeg`).
 
 ## Customise
 
-Edit the `products` list at the beginning of `app.js` to replace the illustrative products and catalogue references. All pricing is on enquiry. Add corresponding images to `assets`. Edit brand copy and Instagram links in `index.html` and `app.js`.
+Edit the `products` list at the beginning of `app.js` to rename styles or update their catalogue references. The numbered JPEGs in `assets` are the product images. All pricing is on enquiry. Edit brand copy and Instagram links in `index.html` and `app.js`.
 
-The product images are original AI-generated concepts. Replace them with the client's approved wholesale catalogue before commercial launch. Minimum order quantities, pack sizes, size runs, trade rates, stock, payment terms and delivery are confirmed by the brand; this preview does not invent them.
+Product names and details are illustrative catalogue entries. Confirm current designs, stock, minimum order quantities, pack sizes, size runs, trade rates, payment terms and delivery with the brand.
 
 Buyers can shortlist styles, enter requested quantities and size requirements, add business/contact/city details and prepare a message to copy and send on Instagram. The form does not submit data to a server or send messages automatically. Business details stay in memory for the current page session; saved styles and enquiry items are stored in the visitor's browser. Payments and order processing are not connected.
 
